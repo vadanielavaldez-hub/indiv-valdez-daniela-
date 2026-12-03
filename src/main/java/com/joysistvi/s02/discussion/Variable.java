@@ -1,4 +1,4 @@
-package com.joysistvi.s03.discussion;
+package com.joysistvi.s02.discussion;
 
 public class Variable {
     public static void main (String [] args ) {
