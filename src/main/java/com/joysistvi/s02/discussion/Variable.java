@@ -16,5 +16,3 @@ public class Variable {
         System.out.println(num3);
     }
 }
-
-}

@@ -13,7 +13,7 @@ public class TernaryOperator {
         // Identify if the number is positive or negative
         int x = 10;
         String result = (x > 0) ? "Positive" : "Negative";
-        System.out.println(result + "Number");
+        System.out.println(result + " Number");
 
     }
 }
