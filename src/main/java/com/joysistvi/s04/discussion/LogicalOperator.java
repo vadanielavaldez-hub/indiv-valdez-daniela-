@@ -1,4 +1,4 @@
-package com.joysistvi.s04.activity;
+package com.joysistvi.s04.discussion;
 
 public class LogicalOperator {
     public static void main(String[] args) {

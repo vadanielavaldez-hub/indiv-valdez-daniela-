@@ -1,4 +1,4 @@
-package com.joysistvi.s04.activity;
+package com.joysistvi.s04.discussion;
 
 public class RelationalOperator {
     public static void main(String[] args) {

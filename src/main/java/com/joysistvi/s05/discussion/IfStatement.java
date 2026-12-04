@@ -15,6 +15,7 @@ public class IfStatement {
 
         // Program that identifies if the grades equivalet remarks of a grade
         int grade = 95;
+
         String remark = "";
         if (grade >= 90 && grade <= 100) { // 90 - 100
             remark = "A";
@@ -27,9 +28,5 @@ public class IfStatement {
         }
         System.out.println("Remark: " + remark);
     }
-
-
-
-
 
 }
