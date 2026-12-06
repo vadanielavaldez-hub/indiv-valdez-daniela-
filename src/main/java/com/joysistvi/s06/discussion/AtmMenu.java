@@ -28,6 +28,7 @@ public class AtmMenu {
             default -> "Invalid Option";
         };
         System.out.println(message);
+        // CONDITION: repeat while the choice is NOT 0 (EXIT). When the user types 0, this becomes false and loop ends.
         scanner.close(); // close the scanner
     }
 
