@@ -4,38 +4,32 @@ import java.util.Arrays;
 
 public class StringMethods_Activity {
     public static void main(String[] args) {
-        String message = "Welcome to Java Programming";
+        String message = "I love learning programming";
 
-        // 1. Checks if the string contains the word "Java"
-        boolean hasJava = message.contains("Java");
-        System.out.println("contains(): " + hasJava);
+        boolean hasProgramming = message.contains("programming");
+        System.out.println("contains(): " + hasProgramming);
 
-        // 2. Checks if the string ends with "Programming"
-        boolean endsWithProg = message.endsWith("Programming");
+        boolean endsWithProg = message.endsWith("programming");
         System.out.println("endsWith(): " + endsWithProg);
 
-        // 3. Checks if the string starts with "Welcome"
-        boolean startsWithWel = message.startsWith("Welcome");
-        System.out.println("startsWith(): " + startsWithWel);
+        boolean startsWithILove = message.startsWith("I love");
+        System.out.println("startsWith(): " + startsWithILove);
 
-        // 4. Finds the starting index (0-based) of "Java"
-        int javaIndex = message.indexOf("Java");
-        System.out.println("indexOf(): " + javaIndex);
+        int progIndex = message.indexOf("programming");
+        System.out.println("indexOf(): " + progIndex);
 
-        // 5. Removes leading and trailing spaces around the string
         String paddedText = "   Hello Java World   ";
         String trimmedText = paddedText.trim();
         System.out.println("trim(): " + trimmedText);
 
-        // 6. Replaces "Java" with "String"
-        String replacedText = message.replace("Java", "String");
+        String replacedText = message.replace("programming", "Java");
         System.out.println("replace(): " + replacedText);
 
-        // 7. Converts "Code" into a char array and formats it with brackets using Arrays.toString()
-        char[] letters = "Code".toCharArray();
+        char[] letters = "HELLO".toCharArray();
         System.out.println("toCharArray(): " + Arrays.toString(letters));
 
-        // 8. Converts an integer (2026) into a String
+
+
         int year = 2026;
         String yearText = String.valueOf(year);
         System.out.println("valueOf(): " + yearText);
