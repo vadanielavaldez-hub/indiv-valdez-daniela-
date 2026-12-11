@@ -49,7 +49,15 @@ public class VariableScope {
 
 
     }
+    String fname;
+    void a(){} // instance method
+    static void b(){} // static method
 
+    void c(){
+        a();
+        System.out.println(this.fname);
+    }
+            // instance method vs static method
     /*
         Compilation Error
         Runtime Exception
