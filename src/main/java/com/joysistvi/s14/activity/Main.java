@@ -2,9 +2,9 @@ package com.joysistvi.s14.activity;
 
 public class Main {
     public static void main(String[] args) {
-        Ballpen ballpen = new Ballpen("Pilot", "Black", 20.0, 1.0);
-        Marker marker = new Marker("Pentel", "Red", 35.0, true);
-        Pencil pencil = new Pencil("Mongol", "Yellow", 10.0, "2B");
+        Ballpen ballpen = new Ballpen("Pilot", "Black", 20, 1);
+        Marker marker = new Marker("Pentel", "Red", 35, true);
+        Pencil pencil = new Pencil("Mongol", "Yellow", 10, "2B");
 
         System.out.println("=== Ballpen ===");
         System.out.println(ballpen);
